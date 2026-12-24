@@ -8,3 +8,5 @@ data/raw/
 02_Regime_Adaptive_ML.md
 docs/resume_and_interview.md
 .claude/
+
+*.pkl
